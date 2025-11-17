@@ -1,0 +1,6 @@
+# Ignore large datasets
+data/
+
+# Ignore python artifacts
+__pycache__/
+*.pyc

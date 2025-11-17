@@ -1,0 +1,7 @@
+pandas
+scikit-learn
+statsmodels
+geopandas
+fiona
+pyproj
+shapely
